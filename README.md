@@ -183,4 +183,4 @@ git push
 
 <!-- ใช้ AI ตรงไหน -->
 
-- ใช้ AI ช่วยร่างและทบทวน type, กฎยืมคืน, การแสดงผลและ event รวมถึงคำตอบ README แล้วตรวจด้วย npm test และ npm run typecheck
+- ใช้ AI ช่วยร่างและทบทวน type, กฎยืมคืน, การแสดงผลและ event รวมถึงคำตอบ README จากนั้นตรวจด้วย npm test และ npm run typecheck
